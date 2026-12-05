@@ -10,7 +10,5 @@ How to run it: The commands people type (pip install pytest matplotlib, pytest, 
 
 Design choices: Best price goes first, same price goes in line order (first in, first out).
 
-Results: Mention spread.png, pnl.png, and what you saw when running the code.
-
 Limitations & next steps:TBD
 
